@@ -1,4 +1,45 @@
 {
-  "aggiornato_al": "2026-11-05",
-  "eventi": []
+  "aggiornato_al": "2026-12-07",
+  "eventi": [
+    {
+      "data": "2026-12-18",
+      "titolo": "I sogni sinfonici di Duke Ellington",
+      "luogo": "Auditorium Sirena",
+      "citta": "Francavilla al Mare",
+      "descrizione": "Alle 21:00, l’Orchestra Sinfonica Abruzzese e la Big Band Consaq portano sul palco la musica di Duke Ellington.",
+      "url": "https://www.eventipescara.it/18-12-2026-i-sogni-sinfonici-di-duke-ellington-francavilla-auditorium-sirena/?noamp=mobile"
+    },
+    {
+      "data": "2026-12-27",
+      "titolo": "Cartoon Village",
+      "luogo": "Piazza Sirena e Viale Nettuno",
+      "citta": "Francavilla al Mare",
+      "descrizione": "Dalle 16:30, parate in costume e il musical C’era una volta.",
+      "url": "https://www.eventipescara.it/natale-2026-a-francavilla-ecco-il-calendario-completo/"
+    },
+    {
+      "data": "2026-12-31",
+      "titolo": "Frah Quintale",
+      "luogo": "Area di Risulta",
+      "citta": "Pescara",
+      "descrizione": "Il concerto di fine anno della città.",
+      "url": "https://www.comune.pescara.it/app/uploads/2026/12/Calendario-Pescara-si-veste-di-stelle-2026.pdf#page=11"
+    },
+    {
+      "data": "2027-01-01",
+      "titolo": "Tiromancino",
+      "luogo": "Area di Risulta",
+      "citta": "Pescara",
+      "descrizione": "Il concerto del primo dell’anno.",
+      "url": "https://www.comune.pescara.it/app/uploads/2026/12/Calendario-Pescara-si-veste-di-stelle-2026.pdf#page=11"
+    },
+    {
+      "data": "2027-01-03",
+      "titolo": "Harry Potter Village",
+      "luogo": "Piazza Sirena",
+      "citta": "Francavilla al Mare",
+      "descrizione": "Dalle 16:30, spettacoli di magia, laboratori e parate per famiglie.",
+      "url": "https://www.eventipescara.it/natale-2026-a-francavilla-ecco-il-calendario-completo/"
+    }
+  ]
 }
